@@ -3,7 +3,7 @@
 Mini-projet individuel : un assistant conversationnel qui utilise un modèle de langage
 exécuté **localement** avec Ollama, avec une interface web faite avec Streamlit.
 
-**Auteur :** _à compléter (prénom et nom)_
+**Auteur :** Aminata Harouna Ba
 
 ## Fonctionnalités
 
@@ -47,7 +47,7 @@ mini-projet-llm-ollama/
 2. Cloner le dépôt :
 
    ```
-   git clone https://github.com/VOTRE-NOM/mini-projet-llm-ollama.git
+   git clone https://github.com/Aminataharouna/mini-projet-llm-ollama.git
    cd mini-projet-llm-ollama
    ```
 
